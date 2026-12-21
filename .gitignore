@@ -1,0 +1,12 @@
+# Personal data: never commit these.
+# Instagram login session (works like a password)
+session.json
+# Your song, usernames and stats picks
+config.json
+state.json
+*.log
+*.tmp
+
+.venv/
+__pycache__/
+.DS_Store
